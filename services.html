@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services | DELAMAN INTERNATIONAL COMPANY LTD</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* SERVICES HERO */
+.services-hero {
+    height: 50vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1601582589907-f92af5ed9db8');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.services-hero h2 {
+    font-size: 42px;
+    letter-spacing: 2px;
+}
+
+/* SERVICES SECTION */
+.services-container {
+    padding: 80px 60px;
+    background: #f8f9fa;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #fca311;
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #0d1b2a;
+}
+
+.service-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* CTA SECTION */
+.services-cta {
+    background: #0d1b2a;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.services-cta h2 {
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.services-cta a {
+    display: inline-block;
+    padding: 14px 35px;
+    background: #fca311;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.services-cta a:hover {
+    background: #ffba08;
+    transform: scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo-text">
+        <h1>DELAMAN</h1>
+        <span>INTERNATIONAL COMPANY LTD</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="products.html">Materials</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="services-hero">
+    <h2>Professional Logistics & Construction Transport Services</h2>
+</section>
+
+<section class="services-container">
+
+    <div class="services-grid">
+
+        <div class="service-card">
+            <div class="service-icon">🚛</div>
+            <h3>Heavy Truck Transport</h3>
+            <p>Reliable transportation of sand, ballast, stones, cement and bulk construction materials across Kenya.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🏗</div>
+            <h3>Construction Site Delivery</h3>
+            <p>On-time and secure delivery directly to construction sites with professional handling.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📦</div>
+            <h3>Bulk Material Supply</h3>
+            <p>Efficient supply chain management for large scale construction projects and contractors.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">⏱</div>
+            <h3>Express Delivery</h3>
+            <p>Urgent delivery solutions ensuring your project never delays due to material shortages.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🌍</div>
+            <h3>Nationwide Coverage</h3>
+            <p>Serving multiple counties with dependable and professional transport logistics solutions.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">💼</div>
+            <h3>Corporate Contracts</h3>
+            <p>Long-term partnerships with contractors, developers, and government infrastructure projects.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="services-cta">
+    <h2>Need Professional Transport Services?</h2>
+    <p>Partner with DELAMAN INTERNATIONAL COMPANY LTD today.</p>
+    <a href="contact.html">Request a Quote</a>
+</section>
+
+<footer>
+    <p>© 2026 DELAMAN INTERNATIONAL COMPANY LTD | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
